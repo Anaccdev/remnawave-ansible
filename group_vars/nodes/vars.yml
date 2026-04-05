@@ -1,0 +1,16 @@
+---
+# ============================================================================
+# group_vars/nodes/vars.yml — публичный файл, можно в git
+# Секреты хранятся в vault.yml (зашифрован)
+# ============================================================================
+
+system_user:          "{{ vault_system_user }}"
+system_user_password: "{{ vault_system_user_password }}"
+app_port:             "{{ vault_app_port }}"
+monitoring_ip:        "{{ vault_consul_server_ip }}"
+consul_server_ip:     "{{ vault_consul_server_ip }}"
+panel_hostname:       "{{ vault_panel_hostname }}"
+ssh_public_key:       "{{ vault_ssh_public_key }}"
+
+prometheus_remnawave_username: "{{ vault_prometheus_remnawave_username }}"
+prometheus_remnawave_password: "{{ vault_prometheus_remnawave_sha512 }}"

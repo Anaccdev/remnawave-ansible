@@ -1,0 +1,23 @@
+# ---
+# ============================================================================
+# host_vars/panel-usa/vars.yml — публичный файл, можно в git
+# Секреты хранятся в vault.yml (зашифрован)
+# ============================================================================
+
+remnawave_panel_domain: "{{ vault_panel_domain }}"
+monitoring_domain:      "{{ vault_monitoring_domain }}"
+grafana_port:           "{{ vault_grafana_port }}"
+
+jwt_auth_secret:        "{{ vault_jwt_auth_secret }}"
+jwt_api_tokens_secret:  "{{ vault_jwt_api_tokens_secret }}"
+
+postgres_user:          "{{ vault_postgres_user }}"
+postgres_password:      "{{ vault_postgres_password }}"
+postgres_db:            "{{ vault_postgres_db }}"
+
+sub_public_domain:      "{{ vault_sub_public_domain | default('') }}"
+
+caddy_auth_admin_user:    "{{ vault_caddy_auth_admin_user }}"
+caddy_auth_admin_email:   "{{ vault_caddy_auth_admin_email }}"
+caddy_auth_admin_secret:  "{{ vault_caddy_auth_admin_secret }}"
+caddy_auth_token_lifetime: "{{ vault_caddy_auth_token_lifetime }}"

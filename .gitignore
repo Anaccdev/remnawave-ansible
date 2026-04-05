@@ -28,10 +28,14 @@ Thumbs.db
 *secret*
 *password*
 *token*
-vault.yml
+# vault.yml
 
 # Backup files
 *.bak
 *.backup
 *~
 
+# Секреты — никогда не в git
+.vault_pass
+secrets.env
+*.vault_pass
